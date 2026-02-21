@@ -1,0 +1,41 @@
+Order_ID,Product_Name,Category,Quantity,Unit_Price,Month
+1001,Laptop,Electronics,2,60000,Jan
+1002,Phone,Electronics,5,25000,Jan
+1003,T-shirt,Clothing,10,800,Jan
+1004,Shoes,Clothing,4,2500,Jan
+1005,Rice Pack,Grocery,15,60,Jan
+1006,Laptop,Electronics,1,60000,Feb
+1007,Phone,Electronics,3,25000,Feb
+1008,T-shirt,Clothing,12,800,Feb
+1009,Shoes,Clothing,6,2500,Feb
+1010,Rice Pack,Grocery,20,60,Feb
+1011,Laptop,Electronics,3,60000,Mar
+1012,Phone,Electronics,4,25000,Mar
+1013,T-shirt,Clothing,8,800,Mar
+1014,Shoes,Clothing,5,2500,Mar
+1015,Rice Pack,Grocery,18,60,Mar
+1016,Laptop,Electronics,2,60000,Apr
+1017,Phone,Electronics,6,25000,Apr
+1018,T-shirt,Clothing,15,800,Apr
+1019,Shoes,Clothing,3,2500,Apr
+1020,Rice Pack,Grocery,22,60,Apr
+1021,Laptop,Electronics,4,60000,May
+1022,Phone,Electronics,7,25000,May
+1023,T-shirt,Clothing,9,800,May
+1024,Shoes,Clothing,8,2500,May
+1025,Rice Pack,Grocery,25,60,May
+1026,Laptop,Electronics,1,60000,Jun
+1027,Phone,Electronics,5,25000,Jun
+1028,T-shirt,Clothing,11,800,Jun
+1029,Shoes,Clothing,7,2500,Jun
+1030,Rice Pack,Grocery,30,60,Jun
+1031,Laptop,Electronics,3,60000,Jul
+1032,Phone,Electronics,4,25000,Jul
+1033,T-shirt,Clothing,13,800,Jul
+1034,Shoes,Clothing,6,2500,Jul
+1035,Rice Pack,Grocery,28,60,Jul
+1036,Laptop,Electronics,2,60000,Aug
+1037,Phone,Electronics,8,25000,Aug
+1038,T-shirt,Clothing,14,800,Aug
+1039,Shoes,Clothing,5,2500,Aug
+1040,Rice Pack,Grocery,26,60,Aug
